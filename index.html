@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convertidor de temperatura</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Convertidor de temperatura</h1>
+    <p>Ingresa la temperatura, elige las unidades y pulsa Convertir.</p>
+
+    <form id="formulario">
+      <input id="valor" type="number" step="any" placeholder="0.00" aria-label="Temperatura">
+
+      <select id="origen" aria-label="Unidad de origen">
+        <option value="">Desde</option>
+        <option value="C">Celsius</option>
+        <option value="F">Fahrenheit</option>
+        <option value="K">Kelvin</option>
+      </select>
+
+      <select id="destino" aria-label="Unidad de destino">
+        <option value="">Hacia</option>
+        <option value="C">Celsius</option>
+        <option value="F">Fahrenheit</option>
+        <option value="K">Kelvin</option>
+      </select>
+
+      <button id="boton" type="submit" disabled>Convertir</button>
+    </form>
+
+    <p id="resultado" aria-live="polite"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
